@@ -7,7 +7,7 @@ Online Shopping System
 •	Member 3: Tester
 •	Member 4: UI/UX Designer
 
-##Project Description
+## Project Description
 The Online Shopping System is a web application that allows users to view products, add products to their cart, and place orders online.
 
 The project is developed using the Agile methodology with continuous development, testing, and feedback.
