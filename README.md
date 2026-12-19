@@ -19,10 +19,9 @@ Tools & Technologies
 •	JavaScript – Client-Side Functionality
 •	MySQL – Database Management
 
-##Branching Strategy
+## Branching Strategy
 
 •	main – Stable project version
 •	feature/login – Login functionality development
 •	feature/register – Registration functionality development
 •	feature/payment – Payment functionality development
-
